@@ -21,6 +21,10 @@ izerak-agent ALL=(root) NOPASSWD: /bin/systemctl start syncthing@theo.service
 izerak-agent ALL=(root) NOPASSWD: /bin/systemctl stop syncthing@theo.service
 izerak-agent ALL=(root) NOPASSWD: /bin/systemctl restart syncthing@theo.service
 
+izerak-agent ALL=(root) NOPASSWD: /bin/systemctl start smbd.service
+izerak-agent ALL=(root) NOPASSWD: /bin/systemctl stop smbd.service
+izerak-agent ALL=(root) NOPASSWD: /bin/systemctl restart smbd.service
+
 izerak-agent ALL=(root) NOPASSWD: /bin/systemctl start commandes-coraboeuf.service
 izerak-agent ALL=(root) NOPASSWD: /bin/systemctl stop commandes-coraboeuf.service
 izerak-agent ALL=(root) NOPASSWD: /bin/systemctl restart commandes-coraboeuf.service
