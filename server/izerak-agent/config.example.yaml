@@ -27,6 +27,9 @@ services:
     unit: qbittorrent-nox.service
   - name: syncthing
     unit: syncthing@theo.service
+  # Partage du disque sur le reseau local (lecteur reseau Windows).
+  - name: samba
+    unit: smbd.service
   # web_port ajoute un bouton « Ouvrir » dans l'application. L'hote est celui
   # des reglages de l'application ; web_scheme (http par defaut) et web_path
   # (/ par defaut) completent l'adresse.
